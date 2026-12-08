@@ -1,16 +1,5 @@
 version: 2
 updates:
-  # Swift Package Manager (Sparkle dependency)
-  - package-ecosystem: "swift"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-      day: "monday"
-    open-pull-requests-limit: 5
-    labels:
-      - "dependencies"
-      - "swift"
-
   # GitHub Actions
   - package-ecosystem: "github-actions"
     directory: "/"
